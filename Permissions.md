@@ -1,7 +1,7 @@
 Below is a table with all available permissions:
 
 | Permissions| Default | Description | Changeable (in config) | Command (If It has one) |
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | `ezstaff.use`  | op | Use the main command.  | /ezstaff | No | |
 | `ezstaff.reload`| no | Reloads the config.  | /ezstaff reload  | No | |
 | `ezstaff.player`  | no | Use the Player GUI (Includes search). | No | |
