@@ -1,1 +1,1 @@
-Spigot: http://bit.ly/EZStaff_Java
+Last Updated **12/23/17** | Copyright © EZStaff
