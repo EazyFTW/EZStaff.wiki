@@ -1,4 +1,4 @@
-EZStaff specific placeholders and PlaceholderAPI (If Installed) In NoPlace, NoBreak, NoDamage, and the Mute Message. (For Now).
+EZStaff's specific placeholder or PlaceholderAPI's placeholders. (**SOME MESSAGES DO NOT SUPPORT THEM!**)
 
 Below is a table with all available placeholders:
 
