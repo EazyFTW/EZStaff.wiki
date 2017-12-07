@@ -1,4 +1,4 @@
-# Project Download Links
+## Project Download Links
 
 **Spigot:** [Click Here](https://www.spigotmc.org/resources/44574/)
 
