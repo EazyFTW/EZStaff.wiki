@@ -1,3 +1,5 @@
-Spigot: [Click Here](https://www.spigotmc.org/resources/44574/)
+# Project Download Links
 
-Bukkit: [Click Here](https://dev.bukkit.org/projects/ezstaff)
+**Spigot:** [Click Here](https://www.spigotmc.org/resources/44574/)
+
+**Bukkit:** [Click Here](https://dev.bukkit.org/projects/ezstaff)
